@@ -1,0 +1,11 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Cortex משתמשת במצלמה כדי שתוכלו לצרף תמונות להודעה לבוט.",
+    "NSPhotoLibraryUsageDescription": "Cortex משתמשת בספריית התמונות שלכם כדי שתוכלו לצרף תמונות להודעה לבוט.",
+    "NSPhotoLibraryAddUsageDescription": "Cortex שומרת בספריית התמונות שלכם תמונות וסרטונים שהורדתם מהתוצרים.",
+    "NSLocalNetworkUsageDescription": "Cortex מתחברת לשרת Cortex באירוח עצמי ברשת המקומית שלכם.",
+    "NSMicrophoneUsageDescription": "Cortex משתמשת במיקרופון לשיחות קוליות עם הבוטים שלכם.",
+    "NSSpeechRecognitionUsageDescription": "Cortex הופכת את הדיבור שלכם להודעות במהלך שיחות קוליות.",
+    "NSFaceIDUsageDescription": "אפשרו ל-Cortex להשתמש ב-Face ID."
+  }
+}

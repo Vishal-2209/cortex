@@ -1,0 +1,11 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "Cortex ใช้กล้องเพื่อให้คุณแนบรูปภาพกับข้อความถึงบอทได้",
+    "NSPhotoLibraryUsageDescription": "Cortex ใช้คลังรูปภาพของคุณเพื่อให้แนบรูปภาพกับข้อความถึงบอทได้",
+    "NSPhotoLibraryAddUsageDescription": "Cortex บันทึกรูปภาพและวิดีโอที่คุณดาวน์โหลดจากอาร์ติแฟกต์ลงในคลังรูปภาพของคุณ",
+    "NSLocalNetworkUsageDescription": "Cortex เชื่อมต่อกับเซิร์ฟเวอร์ Cortex ที่ติดตั้งเองบนเครือข่ายภายในของคุณ",
+    "NSMicrophoneUsageDescription": "Cortex ใช้ไมโครโฟนระหว่างการแชทด้วยเสียงกับบอท",
+    "NSSpeechRecognitionUsageDescription": "Cortex แปลงเสียงพูดของคุณเป็นข้อความระหว่างการแชทด้วยเสียง",
+    "NSFaceIDUsageDescription": "อนุญาตให้ Cortex ใช้ Face ID"
+  }
+}
